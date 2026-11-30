@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+6633a44c5aab4cf9334bace4ecfca70fd41cafd423193f9dd170418f6b105bab  sc_business_management_win_lin_v1.0.0.zip
+65ef60138583f7362a4d2d9086b1cda031ffd84d72d05cb01974fc32e360af5c  install_business_management.ps1
